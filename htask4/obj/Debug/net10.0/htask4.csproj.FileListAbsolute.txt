@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\C#-26.01.30\htask4\bin\Debug\net10.0\htask4.exe
+C:\Users\User\Desktop\C#-26.01.30\htask4\bin\Debug\net10.0\htask4.deps.json
+C:\Users\User\Desktop\C#-26.01.30\htask4\bin\Debug\net10.0\htask4.runtimeconfig.json
+C:\Users\User\Desktop\C#-26.01.30\htask4\bin\Debug\net10.0\htask4.dll
+C:\Users\User\Desktop\C#-26.01.30\htask4\bin\Debug\net10.0\htask4.pdb
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.AssemblyInfo.cs
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.dll
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\refint\htask4.dll
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.pdb
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\htask4.genruntimeconfig.cache
+C:\Users\User\Desktop\C#-26.01.30\htask4\obj\Debug\net10.0\ref\htask4.dll
